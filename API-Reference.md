@@ -54,6 +54,18 @@ Standard Particle Filter (for comparison).
 
 ---
 
+## Smoother classes
+
+### `Linear_PKS`
+```python
+from prg.classes.linear_pks import Linear_PKS
+
+pks = Linear_PKS(param, sKey=42, method="RTS")   # RTS | BF | MBF | MF | DWY | VAR
+```
+Linear pairwise Kalman smoother for linear-Gaussian models — six equivalent backward passes behind one façade (see [Smoothers](Smoothers)). The explicit variant classes `Linear_PKS_RTS`, `Linear_PKS_BF`, `Linear_PKS_MBF`, `Linear_PKS_MF`, `Linear_PKS_DWY`, `Linear_PKS_VAR` are also exported.
+
+---
+
 ## Parameter classes
 
 ### `ParamNonLinear`

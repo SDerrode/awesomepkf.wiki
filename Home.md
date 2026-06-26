@@ -19,11 +19,22 @@ The PKF generalises the classical Kalman filter by relaxing the conditional inde
 
 ---
 
+## Smoothers
+
+| Smoother | Description |
+|----------|-------------|
+| **Linear PKS** | Linear pairwise Kalman smoother for linear-Gaussian models — six equivalent backward passes (`RTS`, `BF`, `MBF`, `MF`, `DWY`, `VAR`) behind one façade `Linear_PKS(param, method=...)` |
+
+See the [Smoothers](Smoothers) page for details.
+
+---
+
 ## Quick links
 
 - 📦 [Installation](Installation)
 - 🔢 [Available Models](Models)
 - 🔧 [Filters & CLI](Filters)
+- 🔁 [Smoothers](Smoothers)
 - 📓 [Tutorials](Tutorials)
 - 🧠 [Data-Driven Dynamics (NNModel)](NNModel)
 - 📄 [Paper Reproducibility](Paper-Reproducibility)
