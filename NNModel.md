@@ -58,8 +58,8 @@ Q_hat  = nn.mQ                            # estimated noise covariance
 `NNModel` can be passed directly to any pairwise filter:
 
 ```python
-from prg.classes.ParamNonLinear import ParamNonLinear
-from prg.classes.NonLinear_EPKF  import NonLinear_EPKF
+from prg.classes.param_nonlinear import ParamNonLinear
+from prg.classes.nonlinear_epkf  import NonLinear_EPKF
 
 p = nn.get_params()
 dim_x, dim_y = p.pop("dim_x"), p.pop("dim_y")
